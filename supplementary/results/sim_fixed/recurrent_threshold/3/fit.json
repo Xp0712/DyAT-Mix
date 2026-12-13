@@ -1,0 +1,28 @@
+{
+  "dataset": "sim_fixed",
+  "arm": "recurrent_threshold",
+  "seed": 3,
+  "cut": 9.565610694885253,
+  "epoch": 13,
+  "epochs_run": 23,
+  "parameters": 53748,
+  "sha256": "84a99bd3990c484d9ad3565557226b643cafc5ce523e82c8fa3ff2fb7dbde30b",
+  "validation": {
+    "epoch": 13,
+    "criterion": 1.4873014019878559,
+    "extreme_rmse": 5.858128804039468,
+    "f1": 0.12511415525114156,
+    "rmse": 9.023583913947446,
+    "precision": 0.06839740389415876,
+    "recall": 0.732620320855615,
+    "ap": 0.07905184907844061,
+    "nll": 2.004068995184797,
+    "decision": 0.09742014370699778,
+    "n": 3000,
+    "events": 187,
+    "tp": 137,
+    "fp": 1866,
+    "fn": 50,
+    "u_ratio_sd": 0.035335251805073256
+  }
+}
