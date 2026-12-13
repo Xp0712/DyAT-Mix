@@ -1,0 +1,28 @@
+{
+  "dataset": "hourly_users",
+  "arm": "loss_only",
+  "seed": 7,
+  "cut": 444.0,
+  "epoch": 25,
+  "epochs_run": 35,
+  "parameters": 53736,
+  "sha256": "0ea35da2a59858795ba93dae2bddb59fd9982aabd1074b64c23b1f3cdca3d73b",
+  "validation": {
+    "epoch": 25,
+    "criterion": 0.5702970251211129,
+    "extreme_rmse": 176.52682835551582,
+    "f1": 0.8272859216255443,
+    "rmse": 110.03272943714032,
+    "precision": 0.9018987341772152,
+    "recall": 0.7640750670241286,
+    "ap": 0.8376998477008821,
+    "nll": 3.0268353616134003,
+    "decision": 0.38889680583086095,
+    "n": 2630,
+    "events": 373,
+    "tp": 285,
+    "fp": 31,
+    "fn": 88,
+    "u_ratio_sd": 0.0
+  }
+}

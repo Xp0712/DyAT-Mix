@@ -1,0 +1,28 @@
+{
+  "dataset": "hourly_users",
+  "arm": "DEMM",
+  "seed": 2,
+  "cut": 444.0,
+  "epoch": 33,
+  "epochs_run": 43,
+  "parameters": 53736,
+  "sha256": "4c0a23187bba34c8a12c2d437a6415ac3287ff6ae12d8e12fae0cc23dc5cf225",
+  "validation": {
+    "epoch": 33,
+    "criterion": 0.5317696704228875,
+    "extreme_rmse": 180.68536064050235,
+    "f1": 0.8751793400286944,
+    "rmse": 90.97406564371983,
+    "precision": 0.941358024691358,
+    "recall": 0.8176943699731903,
+    "ap": 0.8926102460422211,
+    "nll": 4.897023340620986,
+    "decision": 0.18310363235197596,
+    "n": 2630,
+    "events": 373,
+    "tp": 305,
+    "fp": 19,
+    "fn": 68,
+    "u_ratio_sd": 0.0
+  }
+}
