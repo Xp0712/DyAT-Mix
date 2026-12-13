@@ -1,0 +1,28 @@
+{
+  "dataset": "sim_slow",
+  "arm": "diagonal",
+  "seed": 8,
+  "cut": 10.28106994628906,
+  "epoch": 16,
+  "epochs_run": 26,
+  "parameters": 53742,
+  "sha256": "7b8c2850d0ffe0735d520c0f5ffd8f3ef7f395dddcc36bf0b90fd59bdcaeab89",
+  "validation": {
+    "epoch": 16,
+    "criterion": 1.5413449442295886,
+    "extreme_rmse": 7.1035214792669725,
+    "f1": 0.149587178241865,
+    "rmse": 7.972607232872158,
+    "precision": 0.08374116367591082,
+    "recall": 0.7,
+    "ap": 0.08055946267141764,
+    "nll": 2.1870035287746425,
+    "decision": 0.08508743439736306,
+    "n": 3000,
+    "events": 220,
+    "tp": 154,
+    "fp": 1685,
+    "fn": 66,
+    "u_ratio_sd": 0.024016479874909184
+  }
+}
