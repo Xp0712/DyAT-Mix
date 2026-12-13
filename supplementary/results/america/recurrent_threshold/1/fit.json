@@ -1,0 +1,28 @@
+{
+  "dataset": "america",
+  "arm": "recurrent_threshold",
+  "seed": 1,
+  "cut": 22.860000610351562,
+  "epoch": 14,
+  "epochs_run": 24,
+  "parameters": 53748,
+  "sha256": "c6c91706e23b92ea6a2a68d6f1fc49e7edfa16634d28e8b0fde33ce1ab2518ed",
+  "validation": {
+    "epoch": 14,
+    "criterion": 1.8762668791616885,
+    "extreme_rmse": 25.665176816046987,
+    "f1": 0.24644423767114182,
+    "rmse": 18.98634557807294,
+    "precision": 0.17878495660559307,
+    "recall": 0.3964927288280582,
+    "ap": 0.19273697625870573,
+    "nll": 3.294735762859975,
+    "decision": 0.15004234226955443,
+    "n": 24379,
+    "events": 2338,
+    "tp": 927,
+    "fp": 4258,
+    "fn": 1411,
+    "u_ratio_sd": 0.08784681721386164
+  }
+}
