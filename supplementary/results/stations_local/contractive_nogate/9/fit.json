@@ -1,0 +1,28 @@
+{
+  "dataset": "stations_local",
+  "arm": "contractive_nogate",
+  "seed": 9,
+  "cut": 29.0,
+  "epoch": 23,
+  "epochs_run": 33,
+  "parameters": 53741,
+  "sha256": "51ebebe8b0aa85a8e36c29b65bbd9dc6c0b74c726a299a8f2b90d60f17028643",
+  "validation": {
+    "epoch": 23,
+    "criterion": 1.3395585769678817,
+    "extreme_rmse": 34.62397362092752,
+    "f1": 0.854371547891688,
+    "rmse": 10.853291473787344,
+    "precision": 0.8301047120418849,
+    "recall": 0.8800999167360533,
+    "ap": 0.8238896691242606,
+    "nll": 1.057577651525462,
+    "decision": 0.04368316256850403,
+    "n": 109107,
+    "events": 3603,
+    "tp": 3171,
+    "fp": 649,
+    "fn": 432,
+    "u_ratio_sd": 0.09892008265128442
+  }
+}

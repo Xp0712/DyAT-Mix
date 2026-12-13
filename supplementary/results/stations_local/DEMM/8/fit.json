@@ -1,0 +1,28 @@
+{
+  "dataset": "stations_local",
+  "arm": "DEMM",
+  "seed": 8,
+  "cut": 29.0,
+  "epoch": 11,
+  "epochs_run": 21,
+  "parameters": 53736,
+  "sha256": "d6cc9fd9e3ba4e1c782962ee3c5a26df98ee41ab95fea1dcfd24f870485a4421",
+  "validation": {
+    "epoch": 11,
+    "criterion": 1.7622078817568587,
+    "extreme_rmse": 45.14976069199653,
+    "f1": 0.7946804179671597,
+    "rmse": 12.077556082916049,
+    "precision": 0.7774827403080191,
+    "recall": 0.8126561199000832,
+    "ap": 0.7838041710136928,
+    "nll": 1.109816651174083,
+    "decision": 0.24588371965220576,
+    "n": 109107,
+    "events": 3603,
+    "tp": 2928,
+    "fp": 838,
+    "fn": 675,
+    "u_ratio_sd": 0.0
+  }
+}
