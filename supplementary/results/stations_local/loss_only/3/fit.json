@@ -1,0 +1,28 @@
+{
+  "dataset": "stations_local",
+  "arm": "loss_only",
+  "seed": 3,
+  "cut": 29.0,
+  "epoch": 31,
+  "epochs_run": 41,
+  "parameters": 53736,
+  "sha256": "4b9e7faecd02fb320c2661e26e8c345f4c75e9781adc45857fc6d56dd5326dc9",
+  "validation": {
+    "epoch": 31,
+    "criterion": 1.2659751387295555,
+    "extreme_rmse": 32.75625511770452,
+    "f1": 0.8635508998119796,
+    "rmse": 10.924953472130694,
+    "precision": 0.8365860005204268,
+    "recall": 0.8923119622536775,
+    "ap": 0.8257339461468081,
+    "nll": 0.9427597652706784,
+    "decision": 0.19329714938821052,
+    "n": 109107,
+    "events": 3603,
+    "tp": 3215,
+    "fp": 628,
+    "fn": 388,
+    "u_ratio_sd": 0.0
+  }
+}

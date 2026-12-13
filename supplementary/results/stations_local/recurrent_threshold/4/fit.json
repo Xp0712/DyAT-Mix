@@ -1,0 +1,28 @@
+{
+  "dataset": "stations_local",
+  "arm": "recurrent_threshold",
+  "seed": 4,
+  "cut": 29.0,
+  "epoch": 39,
+  "epochs_run": 48,
+  "parameters": 53748,
+  "sha256": "f311f105436ebcb1e90e2dfe91843d1800ca310d3c7f94ca836f7705bd94d839",
+  "validation": {
+    "epoch": 39,
+    "criterion": 1.3165764512956595,
+    "extreme_rmse": 34.07632658485493,
+    "f1": 0.858469293009683,
+    "rmse": 10.673254337371743,
+    "precision": 0.8221544715447154,
+    "recall": 0.8981404385234527,
+    "ap": 0.8278960828015781,
+    "nll": 0.9402645027698845,
+    "decision": 0.19259032259992107,
+    "n": 109107,
+    "events": 3603,
+    "tp": 3236,
+    "fp": 700,
+    "fn": 367,
+    "u_ratio_sd": 0.036004416875480484
+  }
+}
