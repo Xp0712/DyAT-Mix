@@ -1,0 +1,28 @@
+{
+  "dataset": "australia",
+  "arm": "DEMM",
+  "seed": 2,
+  "cut": 17.200000762939453,
+  "epoch": 4,
+  "epochs_run": 14,
+  "parameters": 53736,
+  "sha256": "62ae9549bd5e28dfccfeed023f89c4252ec8e6c56635f8e17bc13b74a9f5ecae",
+  "validation": {
+    "epoch": 4,
+    "criterion": 3.0439086130945103,
+    "extreme_rmse": 38.984917374477334,
+    "f1": 0.22265625,
+    "rmse": 7.946171009405422,
+    "precision": 0.16301239275500476,
+    "recall": 0.351129363449692,
+    "ap": 0.14797225821230936,
+    "nll": 1.487972069356828,
+    "decision": 0.11952627943598669,
+    "n": 16003,
+    "events": 487,
+    "tp": 171,
+    "fp": 878,
+    "fn": 316,
+    "u_ratio_sd": 0.0
+  }
+}

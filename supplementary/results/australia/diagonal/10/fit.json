@@ -1,0 +1,28 @@
+{
+  "dataset": "australia",
+  "arm": "diagonal",
+  "seed": 10,
+  "cut": 17.200000762939453,
+  "epoch": 23,
+  "epochs_run": 33,
+  "parameters": 53742,
+  "sha256": "9fa96440ae0d2f6e7854c948d9df203f7258e3264c6dbdc1cec7a0fde086ef7e",
+  "validation": {
+    "epoch": 23,
+    "criterion": 2.6962225054703137,
+    "extreme_rmse": 33.02782855910291,
+    "f1": 0.224,
+    "rmse": 13.237264092343189,
+    "precision": 0.21832358674463936,
+    "recall": 0.2299794661190965,
+    "ap": 0.13975668004100253,
+    "nll": 1.465187454889985,
+    "decision": 0.1990374204158646,
+    "n": 16003,
+    "events": 487,
+    "tp": 112,
+    "fp": 401,
+    "fn": 375,
+    "u_ratio_sd": 0.05692723205355686
+  }
+}

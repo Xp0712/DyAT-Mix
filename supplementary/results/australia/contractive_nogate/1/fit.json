@@ -1,0 +1,28 @@
+{
+  "dataset": "australia",
+  "arm": "contractive_nogate",
+  "seed": 1,
+  "cut": 17.200000762939453,
+  "epoch": 6,
+  "epochs_run": 16,
+  "parameters": 53741,
+  "sha256": "fb911b57ede2cbc2a957eae7c1513b5b3ce2d4ddcab4d65d86d0870b09b4a2ca",
+  "validation": {
+    "epoch": 6,
+    "criterion": 2.768978482998065,
+    "extreme_rmse": 34.284375353550445,
+    "f1": 0.22429906542056074,
+    "rmse": 10.862312926030238,
+    "precision": 0.226890756302521,
+    "recall": 0.22176591375770022,
+    "ap": 0.14250960904091386,
+    "nll": 1.5414290848492045,
+    "decision": 0.26092773692448434,
+    "n": 16003,
+    "events": 487,
+    "tp": 108,
+    "fp": 368,
+    "fn": 379,
+    "u_ratio_sd": 0.0363111223139533
+  }
+}
